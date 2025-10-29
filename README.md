@@ -65,5 +65,4 @@ You can directly contact us via **Telegram** 👇
 
 ---
 
-## 💼 Repository Example Structure
 
